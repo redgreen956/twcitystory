@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="https://twcitystory.com/wp-content/plugins/surerank/inc/sitemap/assets/sitemap.css?ver=1.11.2"?>
 <?xml-stylesheet type="text/xsl" href="https://twcitystory.com/sitemap-stylesheet.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://twcitystory.com/peak-design-warranty/</loc>
-    <lastmod>2026-08-15T07:20:03+00:00</lastmod>
+    <lastmod>2026-12-06T13:44:15+00:00</lastmod>
     <image:image>
       <image:loc>https://twcitystory.com/wp-content/uploads/2026/06/peak-design.jpg</image:loc>
     </image:image>
@@ -632,7 +633,7 @@
   </url>
   <url>
     <loc>https://twcitystory.com/kaohsiung-drone-license/</loc>
-    <lastmod>2026-08-15T12:22:06+00:00</lastmod>
+    <lastmod>2026-12-07T08:23:22+00:00</lastmod>
     <image:image>
       <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/DJI_20250724172559_0031_D.webp</image:loc>
     </image:image>
@@ -670,10 +671,10 @@
       <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/DJI_20251204165502_0491_D-1024x576.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/.webp</image:loc>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/dji-flip-unboxing-2-1024x576.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/.webp</image:loc>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/dji-flip-unboxing-1-1024x576.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/DJI_20251204165253_0488_D-1024x576.webp</image:loc>
@@ -930,7 +931,7 @@
   </url>
   <url>
     <loc>https://twcitystory.com/lumix-gx9-experience/</loc>
-    <lastmod>2026-08-20T03:37:38+00:00</lastmod>
+    <lastmod>2026-12-06T11:10:32+00:00</lastmod>
     <image:image>
       <image:loc>https://twcitystory.com/wp-content/uploads/2026/08/RE200778.webp</image:loc>
     </image:image>
@@ -1408,10 +1409,62 @@
       <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/SCR-20261204-ssfy.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/SCR-20261204-ssfy.png</image:loc>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/SCR-20261204-shib-1024x937.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://twcitystory.com/godox-im30-pro/</loc>
+    <lastmod>2026-12-06T13:49:47+00:00</lastmod>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/A7409707.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/SCR-20261204-shib-1024x937.png</image:loc>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/A7409707-1024x683.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_8459-1024x683.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_8442-1024x683.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_8448-1024x683.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_9700-768x1024.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_9758-768x1024.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/P1100074-768x1024.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/P1100233-1024x768.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_8501-1024x768.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/P1100367-1024x768.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_8486-1024x768.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_8444-1024x683.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/IMG_8460-1024x683.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/P1110941-768x1024.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/P1110938-1024x768.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://twcitystory.com/wp-content/uploads/2026/12/A7409696-1024x683.webp</image:loc>
     </image:image>
   </url>
 </urlset>
